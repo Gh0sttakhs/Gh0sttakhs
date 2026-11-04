@@ -10,7 +10,7 @@
 ### 🚀 Mission Protocol
 
 - 🎓 I'm currently studying **Informatics and Telecommunications** at the **National and Kapodistrian University of Athens (NKUA)**.
-- 🌱 I’m currently deep diving into **C** and **Network Pentesting**.
+- 🌱 I’m currently deep diving into **C++: OO Programming** and **Artificial Intelligence**.
 - 🐍 I have basic knowledge of **Python** and I'm expanding my skills.
 
 <br>
