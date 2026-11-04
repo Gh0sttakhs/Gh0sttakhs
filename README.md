@@ -12,8 +12,6 @@
 - 🎓 I'm currently studying **Informatics and Telecommunications** at the **National and Kapodistrian University of Athens (NKUA)**.
 - 🌱 I’m currently deep diving into **C** and **Network Pentesting**.
 - 🐍 I have basic knowledge of **Python** and I'm expanding my skills.
-- 🤖 Huge fan of **Mr. Robot**. (Hello, friend.)
-- ⚡ Fun fact: **Control is an illusion.**
 
 <br>
 
