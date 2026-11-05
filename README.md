@@ -1,24 +1,23 @@
-<h1 align="center">Hi there, I'm Gh0sttakhs 👨‍💻</h1>
+# Nikos Alexandris
+**Informatics & Telecommunications @ NKUA**
 
-<p align="center">
-  <b>Informatics & Telecommunications Student @ NKUA</b><br>
-  C / Linux / Low-Level
-</p>
+Computer Science student specializing in Artificial Intelligence and Object-Oriented Architecture. Focused on writing clean code, algorithmic optimization, and working within Linux environments.
 
-<br>
+## 💻 Tech Stack
+- **Core Languages:** Python, C++, Java, C
+- **AI & Algorithms:** Search Algorithms (BFS, DFS, A*), Heuristics, Path Optimization
+- **Systems & Architecture:** Linux (WSL/Bash), RISC-V Assembly, VHDL
+- **Tools & Workflows:** Git, GitHub, VS Code, Terminal
 
-### 🚀 Mission Protocol
+## 🎯 Current Focus
+- Developing and optimizing AI search algorithms and models in Python.
+- Deep diving into complex Object-Oriented design patterns using C++ and Java.
+- Building custom web applications, including an expense tracking platform (Xodros).
 
-- 🎓 I'm currently studying **Informatics and Telecommunications** at the **National and Kapodistrian University of Athens (NKUA)**.
-- 🌱 I’m currently deep diving into **C++: OO Programming** and **Artificial Intelligence**.
-- 🐍 I have basic knowledge of **Python** and I'm expanding my skills.
+## ⚙️ Recent Work & Implementations
+- Path and grid navigation optimization using dynamic programming and memoization.
+- Homoglyph-based message encryption and decryption systems.
+- Audio signal processing (WAV analysis) and low-level memory management in C.
 
-<br>
-
-### 🛠 Tech Stack
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+---
+*Comfortable in the terminal. Always exploring low-level mechanics and systems optimization.*
