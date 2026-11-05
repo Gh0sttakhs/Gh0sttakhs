@@ -18,6 +18,3 @@ Computer Science student specializing in Artificial Intelligence and Object-Orie
 - Path and grid navigation optimization using dynamic programming and memoization.
 - Homoglyph-based message encryption and decryption systems.
 - Audio signal processing (WAV analysis) and low-level memory management in C.
-
----
-*Comfortable in the terminal. Always exploring low-level mechanics and systems optimization.*
